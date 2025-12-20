@@ -1,7 +1,7 @@
 {
   "name": "Breakfast Diner Coffee Calculator",
   "short_name": "Diner Coffee",
-  "description": "simple stupid - you're welcome ma, love you lots - themi",
+  "description": "simple stupid coffee calculator \u2014 themi",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#0b1220",
@@ -15,8 +15,7 @@
     {
       "src": "icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }

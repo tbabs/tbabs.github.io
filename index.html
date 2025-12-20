@@ -24,9 +24,9 @@
       <label class="field">
         <span>How many people are drinking?</span>
         <div class="stepper">
-          <button id="minus" aria-label="decrease">−</button>
-          <input id="people" type="number" min="1" step="1" value="2" inputmode="numeric" pattern="[0-9]*">
-          <button id="plus" aria-label="increase">+</button>
+          <button id="minus">−</button>
+          <input id="people" type="number" min="1" step="1" value="2">
+          <button id="plus">+</button>
         </div>
       </label>
 
@@ -50,19 +50,13 @@
         <div class="big"><span id="waterMark">4</span><span class="unit"> mark</span></div>
       </div>
       <div class="result-box">
-        <div class="result-title">Heaping scoops</div>
-        <div class="big"><span id="scoops">3</span></div>
-      </div>
-      <div class="summary">
-        <div>Total cups: <strong id="totalCups">2.0</strong></div>
-        <div>Rule: water mark = cups × 2</div>
-        <div>Rule: scoops = people + 1</div>
+        <div class="result-title">Coffee scoops</div>
+        <div class="big"><span id="scoops">4</span></div>
       </div>
     </section>
   </main>
 
   <footer class="wrap foot">
-    <button id="installBtn" class="install" hidden>Install App</button>
     <span class="hint">Works offline. Add to Home Screen for app-like use.</span>
   </footer>
 
